@@ -1,94 +1,97 @@
-.courses {
+.section {
   background: var(--surface);
 }
 
-.header {
+.head {
   text-align: center;
   margin-bottom: 56px;
-}
-.header .section-subtitle {
-  margin: 0 auto;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 24px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
 
 .card {
-  display: flex;
-  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 20px;
+  text-align: center;
+  cursor: default;
+  position: relative;
   overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
   transition-delay: var(--delay, 0s) !important;
 }
 
-.cardTop {
+.card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent, #3b82f6);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent, #3b82f6);
+}
+
+.card:hover::after {
+  transform: scaleX(1);
+}
+
+.iconWrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 20px 20px 16px;
-  border-radius: 0;
+  justify-content: center;
+  margin: 0 auto 16px;
+  transition: transform 0.3s ease;
 }
 
-.emoji {
-  font-size: 32px;
+.card:hover .iconWrap {
+  transform: scale(1.1) rotate(-4deg);
 }
 
-.level {
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  padding: 4px 10px;
-  border-radius: 9999px;
-  background: rgba(255,255,255,0.7);
+.icon {
+  font-size: 30px;
 }
 
-.cardBody {
-  padding: 20px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.cardTitle {
+.name {
   font-family: 'Montserrat', sans-serif;
   font-size: 16px;
   font-weight: 700;
-  color: var(--primary-dark);
-  line-height: 1.3;
+  margin-bottom: 8px;
 }
 
-.cardDesc {
+.desc {
   font-family: 'Inter', sans-serif;
-  font-size: 14px;
+  font-size: 13px;
   color: var(--text-muted);
-  line-height: 1.65;
-  flex: 1;
+  line-height: 1.5;
 }
 
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 4px;
-}
-
-.tag {
-  font-family: 'Inter', sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 9999px;
-  letter-spacing: 0.03em;
+.line {
+  display: none;
 }
 
 @media (max-width: 1024px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
 }
-@media (max-width: 600px) {
-  .grid { grid-template-columns: 1fr; }
+@media (max-width: 700px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr 1fr; gap: 12px; }
 }

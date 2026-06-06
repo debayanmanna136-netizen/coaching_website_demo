@@ -3,7 +3,7 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Courses from './components/Courses';
 import WhyUs from './components/WhyUs';
-import Subjects from './components/Subjects';
+
 import Gallery from './components/Gallery';
 import FAQ from './components/FAQ';
 import Contact from './components/Contact';
@@ -18,7 +18,7 @@ export default function Home() {
         <About />
         <Courses />
         <WhyUs />
-        <Subjects />
+
         <Gallery />
         <FAQ />
         <Contact />

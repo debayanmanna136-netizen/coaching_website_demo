@@ -3,6 +3,20 @@ import styles from './Footer.module.css';
 export default function Footer() {
   return (
     <footer className={styles.footer}>
+      <div className="container">
+        <div className={styles.designerHeading}>
+          <div className={styles.designerText}>
+            <span className={styles.designerTag}>Website Created By</span>
+            <h3>Debayan Manna</h3>
+            <p>Crafting premium digital experiences and modern web applications. Looking for a stunning website for your business?</p>
+          </div>
+          <a href="https://debayanmanna.vercel.app/" target="_blank" rel="noopener noreferrer" className={styles.designerBtn}>
+            Find Me <span>→</span>
+          </a>
+        </div>
+        <div className={styles.divider}></div>
+      </div>
+
       <div className={`container ${styles.grid}`}>
         <div className={styles.col}>
           <div className={styles.logo}>

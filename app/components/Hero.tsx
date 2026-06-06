@@ -62,7 +62,7 @@ export default function Hero() {
           </h1>
 
           <p className={`${styles.subtext} fade-up delay-200`}>
-            From Class 1 to B.Tech — structured coaching that builds conceptual clarity,
+            From Class VII to Undergraduate — structured coaching that builds conceptual clarity,
             practical programming skills, and exam-ready confidence under expert guidance.
           </p>
 

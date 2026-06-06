@@ -4,6 +4,67 @@
   padding-top: 80px;
 }
 
+.designerHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 48px;
+  gap: 24px;
+}
+
+.designerText h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 32px;
+  color: #fff;
+  margin: 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.designerText p {
+  color: rgba(255,255,255,0.7);
+  font-size: 15px;
+  max-width: 500px;
+}
+
+.designerTag {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #93c5fd;
+}
+
+.designerBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255,255,255,0.2);
+  text-decoration: none;
+  flex-shrink: 0;
+  margin-right: 48px;
+}
+
+.designerBtn:hover {
+  background: #fff;
+  color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.divider {
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  margin-bottom: 64px;
+}
+
 .grid {
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
